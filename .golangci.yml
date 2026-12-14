@@ -1,0 +1,15 @@
+run:
+  timeout: 5m
+
+linters:
+  disable:
+    - errcheck
+
+issues:
+  exclude-rules:
+    - path: _test\.go
+      linters:
+        - gocritic
+    - linters:
+        - staticcheck
+      text: "SA1019"
